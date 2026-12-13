@@ -25,6 +25,10 @@ public class Navegador {
         mostrar(new MenuControlador(modelo, this).getVista());
     }
 
+    public void mostrarEficiencia() {
+        mostrar(new EficienciaControlador(modelo, this).getVista());
+    }
+    
     private void mostrar(Parent vista) {
         if (scene == null) {
             scene = new Scene(vista);

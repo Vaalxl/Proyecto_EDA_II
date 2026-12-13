@@ -10,9 +10,11 @@ import javafx.scene.control.Alert;
 public class MenuControlador {
 
     private final MenuVista vista;
+    private final Navegador navegador;
 
     public MenuControlador(AppModelo modelo, Navegador navegador) {
         this.vista = new MenuVista(modelo);
+        this.navegador = navegador;
         vista.getBtnRegresar().setOnAction(e -> navegador.mostrarInicio());
         vista.getBotonesTema().forEach((tema, boton) ->
                 boton.setOnAction(e -> seleccionarTema(tema)));
@@ -20,11 +22,16 @@ public class MenuControlador {
 
     //conecta cada modulo
     private void seleccionarTema(TemaModelo tema) {
-        Alert alerta = new Alert(Alert.AlertType.INFORMATION);
-        alerta.setTitle("Escuela Politécnica Nacional");
-        alerta.setHeaderText(tema.toString());
-        alerta.setContentText("Módulo en construcción.");
-        alerta.showAndWait();
+        switch (tema) {
+            case EFICIENCIA_ALGORITMICA -> navegador.mostrarEficiencia();
+            default -> {
+                Alert alerta = new Alert(Alert.AlertType.INFORMATION);
+                alerta.setTitle("Escuela Politécnica Nacional");
+                alerta.setHeaderText(tema.toString());
+                alerta.setContentText("Módulo en construcción.");
+                alerta.showAndWait();
+            }
+        }
     }
 
     public Parent getVista() { return vista.getRoot(); }
