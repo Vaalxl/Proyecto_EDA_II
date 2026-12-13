@@ -28,6 +28,9 @@ public class Navegador {
     public void mostrarEficiencia() {
         mostrar(new EficienciaControlador(modelo, this).getVista());
     }
+    public void mostrarFlujosRed() {
+        mostrar(new FlujoRedControlador(modelo, this).getVista());
+    }
     
     private void mostrar(Parent vista) {
         if (scene == null) {

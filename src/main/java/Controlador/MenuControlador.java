@@ -24,6 +24,7 @@ public class MenuControlador {
     private void seleccionarTema(TemaModelo tema) {
         switch (tema) {
             case EFICIENCIA_ALGORITMICA -> navegador.mostrarEficiencia();
+            case FLUJOS_RED -> navegador.mostrarFlujosRed();
             default -> {
                 Alert alerta = new Alert(Alert.AlertType.INFORMATION);
                 alerta.setTitle("Escuela Politécnica Nacional");
