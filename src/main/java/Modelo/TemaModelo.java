@@ -5,7 +5,8 @@ public enum TemaModelo {
     EFICIENCIA_ALGORITMICA(1, "Eficiencia Algorítmica"),
     ANALISIS_COMPLEJIDAD(2, "Análisis de Complejidad"),
     P_NP(3, "P - NP - NP Hard - NP Completo"),
-    GRAFOS(4, "Grafos");
+    GRAFOS(4, "Grafos"),
+    FLUJOS_RED(5, "Flujos de Red");
 
     private final int numero;
     private final String titulo;

@@ -54,7 +54,7 @@ public class MenuVista {
         Label lblMenu = new Label("MENÚ PRINCIPAL");
         lblMenu.getStyleClass().add("menu-titulo");
 
-        VBox opciones = new VBox(14);
+        VBox opciones = new VBox(10);
         opciones.setAlignment(Pos.CENTER);
         for (TemaModelo tema : modelo.getTemas()) {
             Button b = crearBotonTema(tema);

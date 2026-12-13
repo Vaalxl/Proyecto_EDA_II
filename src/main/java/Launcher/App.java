@@ -19,10 +19,10 @@ public class App extends Application {
         if (logo != null) {
             stage.getIcons().add(new Image(logo));
         }
-        stage.setWidth(900);
+        stage.setWidth(1080);
 
         double altoPantalla = Screen.getPrimary().getVisualBounds().getHeight();
-        stage.setHeight(Math.min(720, altoPantalla - 20));
+        stage.setHeight(Math.min(780, altoPantalla - 20));
         stage.setMinWidth(760);
         stage.setMinHeight(620);
 
